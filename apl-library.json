@@ -1,20 +1,20 @@
 {
-  "name": "x25519",
-  "package": "x25519",
-  "version": "1.0.0",
-  "title": "مكتبة x25519 — مكتبة x25519 للغة APL للغة APL",
-  "description": "مكتبة x25519 للغة APL. كلمات عربية للغة APL تلف حزمة x25519.",
-  "entry": "x25519_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "x25519"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "x25519"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-x25519"
+ "name": "x25519",
+ "package": "x25519",
+ "version": "1.0.0",
+ "title": "مكتبة x25519 للغة APL",
+ "description": "مكتبة x25519 للغة APL. كلمات عربية للغة APL تلف حزمة x25519.",
+ "entry": "x25519_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "x25519"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "x25519"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-x25519"
 }
