@@ -3,7 +3,7 @@
  "package": "x25519",
  "version": "1.0.0",
  "title": "مكتبة x25519 للغة APL",
- "description": "مكتبة x25519 للغة APL. كلمات عربية للغة APL تلف حزمة x25519.",
+ "description": "تشفير المنحنى curve25519 ببايثون خالص بأسماء عربية: المفاتيح والتبادل.",
  "entry": "x25519_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
